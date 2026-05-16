@@ -264,8 +264,6 @@ This simulator implements the core numerical methods behind:
 ---
 
 ## Author
-
-Built as a research portfolio project demonstrating computational imaging,
-wave optics, and scientific Python.
+Chaitanya Tripathi
 
 > *"Holography is not a trick. It is a way of seeing."* — Dennis Gabor
