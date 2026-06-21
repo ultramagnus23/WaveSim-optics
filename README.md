@@ -1,3 +1,9 @@
+> **⚠️ Archived / superseded.** This was my first wave-optics simulator. The active
+> computational-holography work now lives in **[HoloForge](https://github.com/ultramagnus23/HoloForge)**
+> (perception-driven degradation experiments + the in-progress preprint). Kept here for reference.
+
+---
+
 # Interactive Wave Interference & Digital Holography Simulator
 
 > A computational optics simulator built in Python —
